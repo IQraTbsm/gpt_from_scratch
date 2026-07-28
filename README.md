@@ -42,4 +42,4 @@ text → character IDs → token embedding + position embedding → [ attention 
 
 ## Reference
 
-Based on Andrej Karpathy's ["Let's build GPT: from scratch, in code, spelled out"](https://www.youtube.com/watch?v=kCc8FmEb1nY).
+Andrej Karpathy's ["Let's build GPT: from scratch, in code, spelled out"](https://www.youtube.com/watch?v=kCc8FmEb1nY).
